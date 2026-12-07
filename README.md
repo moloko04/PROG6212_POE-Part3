@@ -1,27 +1,27 @@
-# RaceDay Platform - Part 3
+RaceDay Platform - Part 3
 
 This is the final part of the RaceDay platform, bringing together the API and the MVC frontend into a production-ready application.
 
-## Features Implemented
+Features Implemented
 *   **ASP.NET Core MVC Frontend:** A complete web interface that consumes the Part 2 RESTful API using `HttpClient`. No direct database access exists in this project.
 *   **Session-Based Authentication:** Users can register and log in. A JWT token is retrieved from the API and stored in the session to authenticate subsequent API requests.
 *   **Role-Based Interfaces:** Distinct UI and navigation experiences for Organisers and Participants. Unauthenticated users are blocked from protected routes.
 *   **Azure Blob Storage Integration:** The API handles image uploads.
 *   **Docker Support:** The MVC application is containerized.
 
-## Prerequisites
+Prerequisites
 *   .NET 8.0 SDK 
 *   SQL Server (Running locally)
 *   Docker Desktop (Optional, for containerization)
 
-## How to Run Locally (Visual Studio)
+How to Run Locally (Visual Studio)
 1. Open `RaceDay.API.sln` in Visual Studio.
 3. Right-click the Solution in Solution Explorer -> **Properties** -> **Configure Startup Projects**.
 4. Select **Multiple startup projects**.
 5. Set both `RaceDay.API` and `RaceDay.Web` to **Start**.
 6. Press `F5` to run. Two browser windows should open: Swagger for the API, and the Web UI.
 
-## 🐳 Docker Instructions
+🐳 Docker Instructions
 To build and run the MVC Web application inside a Docker container, navigate to the root directory (where the `.sln` and `Dockerfile` are located) and run the following commands:
 
 **1. Build the Docker image:**
