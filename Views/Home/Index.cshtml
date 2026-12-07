@@ -1,0 +1,32 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4 fw-bold text-primary">Welcome to RaceDay</h1>
+    <p class="lead mt-3">The ultimate platform for managing and joining sporting events.</p>
+
+    <hr class="my-4" />
+
+    <div class="row justify-content-center mt-4">
+        <div class="col-md-5 mb-3">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h5 class="card-title">For Participants</h5>
+                    <p class="card-text">Discover upcoming races, enroll in events and view your personal results.</p>
+                    <a asp-controller="Account" asp-action="Login" class="btn btn-outline-primary">Login to Enroll</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-5 mb-3">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h5 class="card-title">For Organisers</h5>
+                    <p class="card-text">Manage your events, track enrollments and publish race results.</p>
+                    <a asp-controller="Account" asp-action="Register" class="btn btn-primary">Organiser Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
