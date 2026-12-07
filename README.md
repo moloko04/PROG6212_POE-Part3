@@ -30,4 +30,5 @@ To build and run the MVC Web application inside a Docker container, navigate to 
 ```bash
 docker build -t raceday-web-app -f Dockerfile .
 
-YouTube Video (https://youtu.be/1MYHwklq6FQ?si=VuMMvHwHoDbksk9C)
+YouTube Video
+[Watch my explanation video here](https://youtu.be/1MYHwklq6FQ?si=vPlYT50bjRjb3_x1)
