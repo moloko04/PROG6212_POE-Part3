@@ -1,6 +1,7 @@
 RaceDay Platform - Part 3
 
 CI/CD Status [![.NET Build](https://github.com/moloko04/PROG6212_POE-Part3/actions/workflows/dotnet.yml/badge.svg)](https://github.com/moloko04/PROG6212_POE-Part3/actions/workflows/dotnet.yml)
+
 This is the final part of the RaceDay platform, bringing together the API and the MVC frontend into a production-ready application.
 
 Features Implemented
