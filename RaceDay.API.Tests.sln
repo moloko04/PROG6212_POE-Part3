@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RaceDay.API.Tests", "RaceDay.API.Tests.csproj", "{AB7FF432-9A00-B8FA-19B6-310A43766B60}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RaceDay.API", "..\RaceDay.API\RaceDay.API.csproj", "{681E7183-2CA2-81D8-A16E-78E6B3E1BF1F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AB7FF432-9A00-B8FA-19B6-310A43766B60}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB7FF432-9A00-B8FA-19B6-310A43766B60}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB7FF432-9A00-B8FA-19B6-310A43766B60}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB7FF432-9A00-B8FA-19B6-310A43766B60}.Release|Any CPU.Build.0 = Release|Any CPU
+		{681E7183-2CA2-81D8-A16E-78E6B3E1BF1F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{681E7183-2CA2-81D8-A16E-78E6B3E1BF1F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{681E7183-2CA2-81D8-A16E-78E6B3E1BF1F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{681E7183-2CA2-81D8-A16E-78E6B3E1BF1F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F7FDC644-7E60-4031-8067-9C17A93274BC}
+	EndGlobalSection
+EndGlobal
