@@ -18,10 +18,10 @@ jobs:
         dotnet-version: 8.0.x
     
     - name: Restore dependencies
-      run: dotnet restore RaceDay.sln
+      run: dotnet restore RaceDay.API.sln
       
     - name: Build
-      run: dotnet build RaceDay.sln --no-restore
+      run: dotnet build RaceDay.API.sln --no-restore
       
     - name: Test
       run: dotnet test RaceDay.API.Tests/RaceDay.API.Tests.csproj --no-build --verbosity normal
