@@ -26,9 +26,10 @@ How to Run Locally (Visual Studio)
 🐳 Docker Instructions
 To build and run the MVC Web application inside a Docker container, navigate to the root directory (where the `.sln` and `Dockerfile` are located) and run the following commands:
 
-**1. Build the Docker image:**
-```bash
-docker build -t raceday-web-app -f Dockerfile .
+1. Open a terminal in the `RaceDay.Web` project folder.
+2. Build the Docker image:
+   ```bash
+   docker build -t raceday-web -f Dockerfile .
 3. docker run -d -p 8080:8080 --name raceday-web-container raceday-web
 4. Access the application at: http://localhost:8080
 
